@@ -1,0 +1,120 @@
+/* Reset + Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f0f2f5, #dbe6f6);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+/* App Container */
+#root {
+  width: 600px;
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px 30px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+.note small {
+  display: block;
+  margin-top: 5px;
+  font-style: italic;
+  color: #777;
+}
+
+
+/* Form */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+  border: 2px solid #4facfe;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #00f2fe;
+  transform: scale(1.05);
+}
+
+/* Notes List */
+.note {
+  background: #fefefe;
+  border-left: 6px solid #4facfe;
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.note:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Note Text */
+.note p {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Delete Button */
+.note button {
+  background: #ff4b5c;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.note button:hover {
+  background: #e63946;
+}
+
+/* Selected Note Highlight */
+.note.selected {
+  background: #e0f7fa;
+  border-left: 6px solid #00bcd4;
+}

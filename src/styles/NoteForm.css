@@ -1,0 +1,25 @@
+.note-form {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.note-form input {
+  flex: 1;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.note-form button {
+  padding: 0.7rem 1rem;
+  border: none;
+  background: #2575fc;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.note-form button:hover {
+  background: #1a5cd8;
+}

@@ -1,0 +1,30 @@
+.note {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  background: #fafafa;
+}
+
+.note p {
+  margin: 0 0 0.5rem;
+}
+
+.note small {
+  display: block;
+  color: gray;
+  margin-bottom: 0.5rem;
+}
+
+.note button {
+  padding: 0.5rem 0.8rem;
+  border: none;
+  background: crimson;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.note button:hover {
+  background: darkred;
+}
